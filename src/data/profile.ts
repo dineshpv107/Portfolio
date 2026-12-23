@@ -22,8 +22,8 @@ export const PROFILE: ProfileData = {
   email: 'dineshpv107@gmail.com',
   phone: '8248213680',
   // Set your exact LinkedIn and GitHub URLs below
-  linkedinUrl: '',
-  githubUrl: '',
+  linkedinUrl: 'https://www.linkedin.com/in/dinesh-p-6aa8171aa/',
+  githubUrl: 'https://github.com/dineshpv107',
   availability: 'Open to Full-Stack & .NET / React Opportunities',
 };
 
